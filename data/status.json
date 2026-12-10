@@ -1,1 +1,47 @@
-{"updatedAt":null,"mode":"none","sources":[],"added":0,"total":0}
+{
+  "updatedAt": "2026-12-10T01:07:21.955Z",
+  "mode": "rules",
+  "sources": [
+    {
+      "id": "hatena-fun",
+      "label": "はてブ 面白ネタ",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "id": "hatena-ent",
+      "label": "はてブ エンタメ",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "id": "hatena-all",
+      "label": "はてブ 総合",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "id": "gtrends",
+      "label": "Google トレンド",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "id": "mastodon-tags",
+      "label": "Mastodon タグ",
+      "ok": true,
+      "count": 20
+    },
+    {
+      "id": "mastodon-links",
+      "label": "Mastodon 話題リンク",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "errors": [
+    "github-models: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  ],
+  "added": 5,
+  "total": 5
+}

@@ -1,1 +1,138 @@
-{"updatedAt":null,"memes":[]}
+{
+  "updatedAt": "2026-12-10T01:07:21.955Z",
+  "memes": [
+    {
+      "id": "8893ce1050",
+      "name": "今年も残りわずかなので今年一番伸びた絵を貼る",
+      "genre": "画像・コラ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "history": [
+        {
+          "d": "2026-12-10",
+          "h": 0.94
+        }
+      ],
+      "links": [
+        {
+          "title": "#今年も残りわずかなので今年一番伸びた絵を貼る",
+          "url": "https://mstdn.jp/tags/%E4%BB%8A%E5%B9%B4%E3%82%82%E6%AE%8B%E3%82%8A%E3%82%8F%E3%81%9A%E3%81%8B%E3%81%AA%E3%81%AE%E3%81%A7%E4%BB%8A%E5%B9%B4%E4%B8%80%E7%95%AA%E4%BC%B8%E3%81%B3%E3%81%9F%E7%B5%B5%E3%82%92%E8%B2%BC%E3%82%8B",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@0418/115693082442539025",
+          "embedUrl": "https://mstdn.jp/@0418/115693082442539025/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@tkt058/115687417552757741",
+          "embedUrl": "https://mstdn.jp/@tkt058/115687417552757741/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "f0366e1cfa",
+      "name": "今年何のびた",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "history": [
+        {
+          "d": "2026-12-10",
+          "h": 0.86
+        }
+      ],
+      "links": [
+        {
+          "title": "#今年何のびた",
+          "url": "https://mstdn.jp/tags/%E4%BB%8A%E5%B9%B4%E4%BD%95%E3%81%AE%E3%81%B3%E3%81%9F",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "ea01d6ef1a",
+      "name": "疲れた時にやらかしたミス",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "history": [
+        {
+          "d": "2026-12-10",
+          "h": 0.75
+        }
+      ],
+      "links": [
+        {
+          "title": "#疲れた時にやらかしたミス",
+          "url": "https://mstdn.jp/tags/%E7%96%B2%E3%82%8C%E3%81%9F%E6%99%82%E3%81%AB%E3%82%84%E3%82%89%E3%81%8B%E3%81%97%E3%81%9F%E3%83%9F%E3%82%B9",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "a80ddd3044",
+      "name": "今年も残りわずかなので今年一番伸びた作品を貼る",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "history": [
+        {
+          "d": "2026-12-10",
+          "h": 0.71
+        }
+      ],
+      "links": [
+        {
+          "title": "#今年も残りわずかなので今年一番伸びた作品を貼る",
+          "url": "https://mstdn.jp/tags/%E4%BB%8A%E5%B9%B4%E3%82%82%E6%AE%8B%E3%82%8A%E3%82%8F%E3%81%9A%E3%81%8B%E3%81%AA%E3%81%AE%E3%81%A7%E4%BB%8A%E5%B9%B4%E4%B8%80%E7%95%AA%E4%BC%B8%E3%81%B3%E3%81%9F%E4%BD%9C%E5%93%81%E3%82%92%E8%B2%BC%E3%82%8B",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "4e8271524f",
+      "name": "YouTuber界隈で動画編集をやってる男のリアルを描いた読み切りマンガ「界隈」",
+      "genre": "動画・ショート",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "history": [
+        {
+          "d": "2026-12-10",
+          "h": 0.44
+        }
+      ],
+      "links": [
+        {
+          "title": "YouTuber界隈で動画編集をやってる男のリアルを描いた読み切りマンガ「界隈」が「何かをクリエイトする人」人に刺さりまくると話題に",
+          "url": "https://posfie.com/@golden_haniwa/p/wFvojrz",
+          "source": "はてブ エンタメ"
+        }
+      ],
+      "embeds": []
+    }
+  ]
+}
