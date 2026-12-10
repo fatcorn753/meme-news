@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import { status, fmtDateTime, modeLabel, memes } from '../lib/data.js';
+const sources = status.sources ?? [];
+---
+<Base title="このサイトについて" current="about" description="ミームずかんの仕組みと更新状況">
+  <header class="page-head">
+    <h1>このサイトについて</h1>
+  </header>
+
+  <div class="prose">
+    <p>流行しているネットミームを、毎日自動でまとめています。見れば今の流行りが分かることを目指しています。</p>
+    <h2>仕組み</h2>
+    <p>はてなブックマーク・Google トレンド・Mastodon の話題を毎日集め、ミームらしいものだけを選んで、ジャンル分けと短い説明を付けています。選別と説明は AI が行うため、誤りや抜けがあります。事件・差別・訃報などに関わる話題は、公開しないようにしています。</p>
+    <h2>画像や動画について</h2>
+    <p>権利のある画像や動画は転載せず、元のページへのリンクで紹介しています。</p>
+  </div>
+
+  <section class="section" aria-labelledby="log">
+    <h2 id="log">更新状況</h2>
+    <div class="td-stats">
+      <div class="td-stat">
+        <span class="td-stat-label">最終更新</span>
+        <span class="td-stat-value">{fmtDateTime(status.updatedAt)}</span>
+      </div>
+      <div class="td-stat">
+        <span class="td-stat-label">掲載数</span>
+        <span class="td-stat-value num">{memes.length}<span class="td-stat-unit">件</span></span>
+      </div>
+    </div>
+    <p>判定方式: {modeLabel(status.mode)}</p>
+    <div class="td-table-wrap">
+      <table class="td-table">
+        <thead><tr><th>情報源</th><th>状態</th><th data-align="end">取得数</th></tr></thead>
+        <tbody>
+          {sources.length === 0 && <tr><td colspan="3">まだ更新されていません</td></tr>}
+          {sources.map((s) => (
+            <tr>
+              <td>{s.label}</td>
+              <td>
+                {s.ok
+                  ? <span class="td-badge" data-tone="success"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m8.5 12.5 2.5 2.5 5-5.5" /></svg>取得できた</span>
+                  : <span class="td-badge" data-tone="warning"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 2.8 19.5h18.4L12 4Z" /><path d="M12 10v4.5" /><path d="M12 17.5h.01" /></svg>取得できなかった</span>}
+              </td>
+              <td data-align="end">{s.count}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</Base>

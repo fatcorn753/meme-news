@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import MemeRow from '../../components/MemeRow.astro';
+import { GENRES, byGenre } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return GENRES.map((g) => ({ params: { slug: g.slug }, props: { genre: g } }));
+}
+const { genre } = Astro.props;
+const list = byGenre(genre.name);
+---
+<Base title={genre.name} current={`genre:${genre.slug}`} description={`${genre.name}のミーム一覧`}>
+  <header class="page-head">
+    <h1>{genre.name}</h1>
+    <p class="lede num">{list.length} 件</p>
+  </header>
+  {list.length === 0 ? (
+    <div class="td-empty">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h5l1.5 2.5h5L16 13h5" /><path d="M5.5 5h13L21 13v6H3v-6L5.5 5Z" /></svg>
+      <p class="td-empty-title">このジャンルのミームはまだありません</p>
+      <p>新しく見つかると、自動でここに並びます。</p>
+    </div>
+  ) : (
+    <ul class="td-list">{list.map((m) => <MemeRow meme={m} showGenre={false} />)}</ul>
+  )}
+</Base>

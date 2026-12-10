@@ -1,0 +1,55 @@
+---
+// 公式の埋め込みだけを出す。押すまで iframe を読み込まない(読み込みが軽く、押す前に第三者へ通信しない)。
+import { EMBED_HOSTS } from '../../scripts/lib/embeds.mjs';
+
+const { embeds = [] } = Astro.props;
+// 保存データが書き換わっていても、許可リスト外のホストは出さない
+const safe = embeds.filter((e) => {
+  try {
+    const u = new URL(e.embedUrl);
+    return u.protocol === 'https:' && EMBED_HOSTS.includes(u.hostname);
+  } catch { return false; }
+});
+const isVideo = (t) => t === 'youtube' || t === 'niconico';
+---
+{safe.length > 0 && (
+  <section class="section" aria-labelledby="watch">
+    <h2 id="watch">見てみる</h2>
+    <div class="embeds" data-allowed={EMBED_HOSTS.join(',')}>
+      {safe.map((e) => (
+        <figure class="embed" data-kind={isVideo(e.type) ? 'video' : 'post'}>
+          <div class="embed-frame">
+            <button class="td-btn embed-load" type="button" data-src={e.embedUrl} data-title={e.label}>
+              {isVideo(e.type) ? '再生する' : '表示する'}<span class="visually-hidden">({e.label})</span>
+            </button>
+          </div>
+          <figcaption>
+            {e.label}・<a href={e.url} rel="noopener noreferrer" target="_blank">元のページで見る</a>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+    <p class="td-help">「{safe.some((e) => isVideo(e.type)) ? '再生する' : '表示する'}」を押すと、各サービスの公式プレイヤーを読み込みます。押すまで外部には通信しません。</p>
+  </section>
+)}
+
+<script>
+  document.addEventListener('click', (ev) => {
+    const btn = (ev.target as Element).closest?.('.embed-load') as HTMLButtonElement | null;
+    if (!btn) return;
+    let url: URL;
+    try { url = new URL(btn.dataset.src ?? ''); } catch { return; }
+    const allowed = (btn.closest('[data-allowed]') as HTMLElement | null)?.dataset.allowed?.split(',') ?? [];
+    if (url.protocol !== 'https:' || !allowed.includes(url.hostname)) return;
+    const frame = document.createElement('iframe');
+    frame.src = url.href;
+    frame.title = btn.dataset.title ?? '埋め込み';
+    frame.loading = 'lazy';
+    frame.allow = 'fullscreen; encrypted-media; picture-in-picture';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin'; // YouTube はリファラが無いと再生を拒否する
+    frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-presentation');
+    btn.replaceWith(frame);
+    frame.focus();
+  });
+</script>

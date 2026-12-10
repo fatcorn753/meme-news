@@ -1,0 +1,23 @@
+---
+import { ticks, genreByName } from '../lib/data.js';
+const { meme, showGenre = true } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const path = `${base}meme/${meme.id}/`.replace(/\/{2,}/g, '/');
+const genre = genreByName(meme.genre);
+---
+<li>
+  <a class="td-row meme" href={path}>
+    <span class="td-row-main">
+      <span class="row-top">
+        <span class="td-row-title">{meme.name}</span>
+        {showGenre && <span class="td-badge">{genre.name}</span>}
+      </span>
+      {meme.summary && <span class="row-sub">{meme.summary}</span>}
+    </span>
+    <span class="td-row-end">
+      <span class="td-ticks" aria-hidden="true">
+        {ticks(meme).map((t) => <i data-level={t.level} data-today={t.today ? '' : undefined}></i>)}
+      </span>
+    </span>
+  </a>
+</li>

@@ -1,0 +1,64 @@
+---
+import Base from '../../layouts/Base.astro';
+import Embeds from '../../components/Embeds.astro';
+import { memes, ticks, genreByName } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return memes.map((m) => ({ params: { id: m.id }, props: { meme: m } }));
+}
+const { meme } = Astro.props;
+const genre = genreByName(meme.genre);
+const base = import.meta.env.BASE_URL;
+const genreHref = `${base}genre/${genre.slug}/`.replace(/\/{2,}/g, '/');
+const days = ticks(meme, 14);
+const active = meme.history.length;
+---
+<Base title={meme.name} current={`genre:${genre.slug}`} description={meme.summary || `${meme.name}の話題まとめ`}>
+  <header class="page-head">
+    <p><a href={genreHref}>{genre.name}</a></p>
+    <h1>{meme.name}</h1>
+    {meme.summary && <p class="lede">{meme.summary}</p>}
+  </header>
+
+  <div class="td-stats">
+    <div class="td-stat">
+      <span class="td-stat-label">話題になった日</span>
+      <span class="td-stat-value num">{active}<span class="td-stat-unit">日</span></span>
+      <span class="td-ticks" aria-hidden="true">
+        {days.map((t) => <i data-level={t.level} data-today={t.today ? '' : undefined}></i>)}
+      </span>
+    </div>
+    <div class="td-stat">
+      <span class="td-stat-label">初めて見つけた日</span>
+      <span class="td-stat-value num">{meme.firstSeen.slice(5).replace('-', '/')}</span>
+    </div>
+  </div>
+
+  {(meme.origin || meme.usage) && (
+    <section class="section" aria-labelledby="about">
+      <h2 id="about">由来と使い方</h2>
+      <dl class="meta-list">
+        {meme.origin && <div><dt>由来</dt><dd>{meme.origin}</dd></div>}
+        {meme.usage && <div><dt>使い方</dt><dd>{meme.usage}</dd></div>}
+      </dl>
+    </section>
+  )}
+
+  <Embeds embeds={meme.embeds ?? []} />
+
+  <section class="section" aria-labelledby="links">
+    <h2 id="links">元の話題を見る</h2>
+    <ul class="td-list link-list">
+      {meme.links.map((l) => (
+        <li>
+          <a class="td-row" href={l.url} rel="noopener noreferrer" target="_blank">
+            <span class="td-row-main">
+              <span class="td-row-title">{l.title}</span>
+              <span class="td-row-meta">{l.source}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
