@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:43:50.352Z",
+  "updatedAt": "2026-12-11T10:45:46.355Z",
   "memes": [
     {
       "id": "8893ce1050",
@@ -172,6 +172,182 @@
         }
       ],
       "embeds": []
+    },
+    {
+      "id": "bdea81b7de",
+      "name": "警察がジョイ・ディヴィジョンのメンバーの誰かが「ヨークシャーの切り裂き魔」ではな",
+      "genre": "音ネタ・曲",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "history": [
+        {
+          "d": "2026-12-11",
+          "h": 0.89
+        }
+      ],
+      "links": [
+        {
+          "title": "警察がジョイ・ディヴィジョンのメンバーの誰かが「ヨークシャーの切り裂き魔」ではないかと疑っていた時 カナダの著名な音楽ライターがコラム執筆 - amass",
+          "url": "https://amass.jp/193495/",
+          "source": "はてブ エンタメ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "c7164ab689",
+      "name": "pityスロット",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "history": [
+        {
+          "d": "2026-12-11",
+          "h": 0.84
+        }
+      ],
+      "links": [
+        {
+          "title": "#pityスロット",
+          "url": "https://mstdn.jp/tags/pity%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "0687072a6c",
+      "name": "くまぷオセロ",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "history": [
+        {
+          "d": "2026-12-11",
+          "h": 0.68
+        }
+      ],
+      "links": [
+        {
+          "title": "#くまぷオセロ",
+          "url": "https://mstdn.jp/tags/%E3%81%8F%E3%81%BE%E3%81%B7%E3%82%AA%E3%82%BB%E3%83%AD",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "8f4d0e637d",
+      "name": "くまぷgame",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "history": [
+        {
+          "d": "2026-12-11",
+          "h": 0.65
+        }
+      ],
+      "links": [
+        {
+          "title": "#くまぷgame",
+          "url": "https://mstdn.jp/tags/%E3%81%8F%E3%81%BE%E3%81%B7game",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "834f80e28a",
+      "name": "kuizyお絵描き診断",
+      "genre": "画像・コラ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "history": [
+        {
+          "d": "2026-12-11",
+          "h": 0.58
+        }
+      ],
+      "links": [
+        {
+          "title": "#kuizyお絵描き診断",
+          "url": "https://mstdn.jp/tags/kuizy%E3%81%8A%E7%B5%B5%E6%8F%8F%E3%81%8D%E8%A8%BA%E6%96%AD",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@mo_cha_20/111199006538276811",
+          "embedUrl": "https://mstdn.jp/@mo_cha_20/111199006538276811/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@mo_cha_20/111198972326375696",
+          "embedUrl": "https://mstdn.jp/@mo_cha_20/111198972326375696/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@nessilinikoniko/110246673247953384",
+          "embedUrl": "https://mstdn.jp/@nessilinikoniko/110246673247953384/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "b76572587f",
+      "name": "私と描いてわかる女子力診断",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "history": [
+        {
+          "d": "2026-12-11",
+          "h": 0.55
+        }
+      ],
+      "links": [
+        {
+          "title": "#私と描いてわかる女子力診断",
+          "url": "https://mstdn.jp/tags/%E7%A7%81%E3%81%A8%E6%8F%8F%E3%81%84%E3%81%A6%E3%82%8F%E3%81%8B%E3%82%8B%E5%A5%B3%E5%AD%90%E5%8A%9B%E8%A8%BA%E6%96%AD",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@mo_cha_20/111198972326375696",
+          "embedUrl": "https://mstdn.jp/@mo_cha_20/111198972326375696/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@for20minute/111204651846427681",
+          "embedUrl": "https://mstdn.jp/@for20minute/111204651846427681/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
     },
     {
       "id": "ea01d6ef1a",
