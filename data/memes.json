@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:25:17.128Z",
+  "updatedAt": "2026-12-17T01:41:34.964Z",
   "memes": [
     {
       "id": "f4540e409c",
@@ -9,11 +9,15 @@
       "origin": "",
       "usage": "",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "history": [
         {
           "d": "2026-12-16",
           "h": 1
+        },
+        {
+          "d": "2026-12-17",
+          "h": 0.44
         }
       ],
       "links": [
@@ -33,11 +37,15 @@
       "origin": "",
       "usage": "",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "history": [
         {
           "d": "2026-12-16",
           "h": 0.92
+        },
+        {
+          "d": "2026-12-17",
+          "h": 0.63
         }
       ],
       "links": [
@@ -48,6 +56,116 @@
         }
       ],
       "embeds": []
+    },
+    {
+      "id": "805d55ab73",
+      "name": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミ",
+      "genre": "その他",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "history": [
+        {
+          "d": "2026-12-17",
+          "h": 0.95
+        }
+      ],
+      "links": [
+        {
+          "title": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミームを使うな！ 第3回 - コミックナタリー",
+          "url": "https://natalie.mu/comic/column/699732",
+          "source": "はてブ 面白ネタ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "a636ce3ff8",
+      "name": "見た人は必ず性癖を1つ絶対暴露する",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "history": [
+        {
+          "d": "2026-12-17",
+          "h": 0.73
+        }
+      ],
+      "links": [
+        {
+          "title": "#見た人は必ず性癖を1つ絶対暴露する",
+          "url": "https://mstdn.jp/tags/%E8%A6%8B%E3%81%9F%E4%BA%BA%E3%81%AF%E5%BF%85%E3%81%9A%E6%80%A7%E7%99%96%E3%82%921%E3%81%A4%E7%B5%B6%E5%AF%BE%E6%9A%B4%E9%9C%B2%E3%81%99%E3%82%8B",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@colorfulnote/112433644077406132",
+          "embedUrl": "https://mstdn.jp/@colorfulnote/112433644077406132/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@j_armor129/112297706136014625",
+          "embedUrl": "https://mstdn.jp/@j_armor129/112297706136014625/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@neeko/110312176215189144",
+          "embedUrl": "https://mstdn.jp/@neeko/110312176215189144/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "6b38c1bd16",
+      "name": "ポリティカルパン",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "history": [
+        {
+          "d": "2026-12-17",
+          "h": 0.58
+        }
+      ],
+      "links": [
+        {
+          "title": "#ポリティカルパン",
+          "url": "https://mstdn.jp/tags/%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@rememberwhodidwhat/117683213050759313",
+          "embedUrl": "https://mstdn.jp/@rememberwhodidwhat/117683213050759313/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@rememberwhodidwhat/117761471207518197",
+          "embedUrl": "https://mstdn.jp/@rememberwhodidwhat/117761471207518197/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@rememberwhodidwhat/117674887025094820",
+          "embedUrl": "https://mstdn.jp/@rememberwhodidwhat/117674887025094820/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
     },
     {
       "id": "f312b52615",
