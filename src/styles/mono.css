@@ -1,0 +1,138 @@
+/*
+ * 白黒テーマ — tokens.css / base.css / components.css / site.css の後に読み込む。
+ * <html data-accent="mono"> のときだけ効く。属性を koke / kohaku に戻せば元の配色に戻る。
+ *
+ * 方針: 白い地に黒い文字。補助の要素は灰色。色相は使わない(彩度 0)。
+ * 角丸は小さくそろえ、影や色付きの面などの飾りをなくす。
+ * コントラストは本文 7:1 以上、補助文字 4.5:1 以上、操作部品の枠 3:1 以上を保つ。
+ */
+
+/* ---------- ライト ---------- */
+:root[data-accent="mono"] {
+  --n-h: 0;
+
+  --bg-canvas:      oklch(1 0 0);        /* 白 */
+  --bg-surface:     oklch(1 0 0);
+  --bg-subtle:      oklch(0.965 0 0);    /* hover・区画のごく薄い灰色 */
+  --bg-elevated:    oklch(1 0 0);
+  --border-subtle:  oklch(0.900 0 0);
+  --border-control: oklch(0.600 0 0);
+  --text-primary:   oklch(0.180 0 0);    /* ほぼ黒 */
+  --text-secondary: oklch(0.470 0 0);    /* 灰色 */
+
+  --accent-solid:   oklch(0.180 0 0);    /* 黒 */
+  --accent-hover:   oklch(0.320 0 0);
+  --accent-text:    oklch(0.180 0 0);    /* リンクも黒(下線で見分ける) */
+  --accent-tint:    oklch(0.930 0 0);
+  --on-accent:      oklch(1 0 0);
+
+  --success-text:   oklch(0.300 0 0);
+  --success-tint:   oklch(0.950 0 0);
+  --warning-text:   oklch(0.300 0 0);
+  --warning-tint:   oklch(0.950 0 0);
+  --error-text:     oklch(0.300 0 0);
+  --error-tint:     oklch(0.950 0 0);
+
+  --scrim:          oklch(0 0 0 / 0.40);
+  --shadow-color:   0 0 0;
+  --shadow-sm: none;
+  --shadow-md: 0 0 0 1px oklch(0 0 0 / 0.12);
+
+  /* 角丸は小さく、左右対称に */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --shape-control: 4px;
+  --shape-panel: 4px;
+}
+
+/* ---------- ダーク(端末設定) ---------- */
+@media (prefers-color-scheme: dark) {
+  :root[data-accent="mono"]:not([data-theme="light"]) {
+    --bg-canvas:      oklch(0.150 0 0);  /* 黒 */
+    --bg-surface:     oklch(0.150 0 0);
+    --bg-subtle:      oklch(0.210 0 0);
+    --bg-elevated:    oklch(0.210 0 0);
+    --border-subtle:  oklch(0.300 0 0);
+    --border-control: oklch(0.560 0 0);
+    --text-primary:   oklch(0.960 0 0);  /* ほぼ白 */
+    --text-secondary: oklch(0.720 0 0);
+    --accent-solid:   oklch(0.960 0 0);
+    --accent-hover:   oklch(0.850 0 0);
+    --accent-text:    oklch(0.960 0 0);
+    --accent-tint:    oklch(0.260 0 0);
+    --on-accent:      oklch(0.150 0 0);
+    --success-text:   oklch(0.880 0 0);
+    --success-tint:   oklch(0.250 0 0);
+    --warning-text:   oklch(0.880 0 0);
+    --warning-tint:   oklch(0.250 0 0);
+    --error-text:     oklch(0.880 0 0);
+    --error-tint:     oklch(0.250 0 0);
+    --shadow-md: 0 0 0 1px oklch(1 0 0 / 0.14);
+  }
+}
+
+/* ---------- ダーク(明示指定)。上と同じ値 ---------- */
+:root[data-theme="dark"][data-accent="mono"] {
+  --bg-canvas:      oklch(0.150 0 0);
+  --bg-surface:     oklch(0.150 0 0);
+  --bg-subtle:      oklch(0.210 0 0);
+  --bg-elevated:    oklch(0.210 0 0);
+  --border-subtle:  oklch(0.300 0 0);
+  --border-control: oklch(0.560 0 0);
+  --text-primary:   oklch(0.960 0 0);
+  --text-secondary: oklch(0.720 0 0);
+  --accent-solid:   oklch(0.960 0 0);
+  --accent-hover:   oklch(0.850 0 0);
+  --accent-text:    oklch(0.960 0 0);
+  --accent-tint:    oklch(0.260 0 0);
+  --on-accent:      oklch(0.150 0 0);
+  --success-text:   oklch(0.880 0 0);
+  --success-tint:   oklch(0.250 0 0);
+  --warning-text:   oklch(0.880 0 0);
+  --warning-tint:   oklch(0.250 0 0);
+  --error-text:     oklch(0.880 0 0);
+  --error-tint:     oklch(0.250 0 0);
+  --shadow-md: 0 0 0 1px oklch(1 0 0 / 0.14);
+}
+
+/* ---------- 部品の飾りを減らす ---------- */
+
+/* サイドバーとタブバーは地と同じ色にし、細い線だけで区切る */
+:root[data-accent="mono"] .side,
+:root[data-accent="mono"] .tabbar { background: var(--bg-canvas); }
+
+/* 今いるページは黒地に白文字(ダークでは反転) */
+:root[data-accent="mono"] .side-link[aria-current="page"] {
+  background: var(--accent-solid); color: var(--on-accent);
+}
+:root[data-accent="mono"] .side-link[aria-current="page"] .side-count { color: inherit; opacity: 0.75; }
+:root[data-accent="mono"] .side-link:hover:not([aria-current="page"]) { background: var(--bg-subtle); }
+
+/* モバイルのタブバー: 選んでいるタブは太字と上の線で示す */
+:root[data-accent="mono"] .tabbar a[aria-current="page"] {
+  color: var(--text-primary); font-weight: var(--weight-bold);
+  box-shadow: inset 0 2px 0 var(--text-primary);
+}
+
+/* ブランド名は少し大きく、字間を詰めて文字だけのロゴに */
+:root[data-accent="mono"] .brand { font-size: var(--text-xl); letter-spacing: -0.01em; }
+
+/* ジャンルのバッジは枠線だけにする */
+:root[data-accent="mono"] .td-badge {
+  background: transparent; color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+:root[data-accent="mono"] .td-badge[data-tone] { background: transparent; color: var(--text-primary); border-color: var(--border-control); }
+
+/* 主な見出しの下に細い線を引き、区切りをはっきりさせる */
+:root[data-accent="mono"] .page-head {
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--text-primary);
+}
+
+/* 埋め込みの枠は地と同じ白に */
+:root[data-accent="mono"] .embed-frame { background: var(--bg-canvas); }
+
+/* 選択範囲は反転 */
+:root[data-accent="mono"] ::selection { background: var(--text-primary); color: var(--bg-canvas); }
