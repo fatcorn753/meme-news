@@ -1,6 +1,220 @@
 {
-  "updatedAt": "2026-12-17T01:41:34.964Z",
+  "updatedAt": "2026-12-18T00:07:49.297Z",
   "memes": [
+    {
+      "id": "805d55ab73",
+      "name": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミ",
+      "genre": "その他",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
+      "history": [
+        {
+          "d": "2026-12-17",
+          "h": 0.95
+        },
+        {
+          "d": "2026-12-18",
+          "h": 0.76
+        }
+      ],
+      "links": [
+        {
+          "title": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミームを使うな！ 第3回 - コミックナタリー",
+          "url": "https://natalie.mu/comic/column/699732",
+          "source": "はてブ 面白ネタ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "a636ce3ff8",
+      "name": "見た人は必ず性癖を1つ絶対暴露する",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
+      "history": [
+        {
+          "d": "2026-12-17",
+          "h": 0.73
+        },
+        {
+          "d": "2026-12-18",
+          "h": 0.78
+        }
+      ],
+      "links": [
+        {
+          "title": "#見た人は必ず性癖を1つ絶対暴露する",
+          "url": "https://mstdn.jp/tags/%E8%A6%8B%E3%81%9F%E4%BA%BA%E3%81%AF%E5%BF%85%E3%81%9A%E6%80%A7%E7%99%96%E3%82%921%E3%81%A4%E7%B5%B6%E5%AF%BE%E6%9A%B4%E9%9C%B2%E3%81%99%E3%82%8B",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@colorfulnote/112433644077406132",
+          "embedUrl": "https://mstdn.jp/@colorfulnote/112433644077406132/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@j_armor129/112297706136014625",
+          "embedUrl": "https://mstdn.jp/@j_armor129/112297706136014625/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@neeko/110312176215189144",
+          "embedUrl": "https://mstdn.jp/@neeko/110312176215189144/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "2c595e641c",
+      "name": "このタグを見た人は持ってる中で戦闘力高そうなの晒せ",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "history": [
+        {
+          "d": "2026-12-18",
+          "h": 0.9
+        }
+      ],
+      "links": [
+        {
+          "title": "#このタグを見た人は持ってる中で戦闘力高そうなの晒せ",
+          "url": "https://mstdn.jp/tags/%E3%81%93%E3%81%AE%E3%82%BF%E3%82%B0%E3%82%92%E8%A6%8B%E3%81%9F%E4%BA%BA%E3%81%AF%E6%8C%81%E3%81%A3%E3%81%A6%E3%82%8B%E4%B8%AD%E3%81%A7%E6%88%A6%E9%97%98%E5%8A%9B%E9%AB%98%E3%81%9D%E3%81%86%E3%81%AA%E3%81%AE%E6%99%92%E3%81%9B",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@Azukyuda/109472505774523883",
+          "embedUrl": "https://mstdn.jp/@Azukyuda/109472505774523883/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@pegassa06/109472467471055525",
+          "embedUrl": "https://mstdn.jp/@pegassa06/109472467471055525/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@zaoriku/109472461136262609",
+          "embedUrl": "https://mstdn.jp/@zaoriku/109472461136262609/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "f7320334f7",
+      "name": "2026毛象年度总结",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "history": [
+        {
+          "d": "2026-12-18",
+          "h": 0.85
+        }
+      ],
+      "links": [
+        {
+          "title": "#2026毛象年度总结",
+          "url": "https://mstdn.jp/tags/2026%E6%AF%9B%E8%B1%A1%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "8c5fe52a4a",
+      "name": "自分の名前からあ行を抜くと可愛くなるらしい",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "history": [
+        {
+          "d": "2026-12-18",
+          "h": 0.58
+        }
+      ],
+      "links": [
+        {
+          "title": "#自分の名前からあ行を抜くと可愛くなるらしい",
+          "url": "https://mstdn.jp/tags/%E8%87%AA%E5%88%86%E3%81%AE%E5%90%8D%E5%89%8D%E3%81%8B%E3%82%89%E3%81%82%E8%A1%8C%E3%82%92%E6%8A%9C%E3%81%8F%E3%81%A8%E5%8F%AF%E6%84%9B%E3%81%8F%E3%81%AA%E3%82%8B%E3%82%89%E3%81%97%E3%81%84",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "01352bec29",
+      "name": "「異世界転生もので右翼をやる展開を見てみたい」の願望に、安徳天皇モデルの異世界転",
+      "genre": "その他",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "history": [
+        {
+          "d": "2026-12-18",
+          "h": 0.52
+        }
+      ],
+      "links": [
+        {
+          "title": "「異世界転生もので右翼をやる展開を見てみたい」の願望に、安徳天皇モデルの異世界転生モノ爆誕『祖母に「波の下にも都がございます」と言われて海に飛び込んだら、マジで異世界に都があった件』",
+          "url": "https://togetter.com/li/2785263",
+          "source": "はてブ 総合"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "671e870427",
+      "name": "「お母さん、オンドゥル語って知ってる？」今中学校でレジェンド級ネットミームが広ま",
+      "genre": "その他",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "history": [
+        {
+          "d": "2026-12-18",
+          "h": 0.5
+        }
+      ],
+      "links": [
+        {
+          "title": "「お母さん、オンドゥル語って知ってる？」今中学校でレジェンド級ネットミームが広まっているという話…22年の時を超えてまだネタにされているのか",
+          "url": "https://togetter.com/li/2785266",
+          "source": "はてブ 総合"
+        }
+      ],
+      "embeds": []
+    },
     {
       "id": "f4540e409c",
       "name": "あかね噺のすごいところは父親が死んでないのに死んでる感じでずっと進んでいるところ",
@@ -56,73 +270,6 @@
         }
       ],
       "embeds": []
-    },
-    {
-      "id": "805d55ab73",
-      "name": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミ",
-      "genre": "その他",
-      "summary": "",
-      "origin": "",
-      "usage": "",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "history": [
-        {
-          "d": "2026-12-17",
-          "h": 0.95
-        }
-      ],
-      "links": [
-        {
-          "title": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミームを使うな！ 第3回 - コミックナタリー",
-          "url": "https://natalie.mu/comic/column/699732",
-          "source": "はてブ 面白ネタ"
-        }
-      ],
-      "embeds": []
-    },
-    {
-      "id": "a636ce3ff8",
-      "name": "見た人は必ず性癖を1つ絶対暴露する",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "",
-      "origin": "",
-      "usage": "",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "history": [
-        {
-          "d": "2026-12-17",
-          "h": 0.73
-        }
-      ],
-      "links": [
-        {
-          "title": "#見た人は必ず性癖を1つ絶対暴露する",
-          "url": "https://mstdn.jp/tags/%E8%A6%8B%E3%81%9F%E4%BA%BA%E3%81%AF%E5%BF%85%E3%81%9A%E6%80%A7%E7%99%96%E3%82%921%E3%81%A4%E7%B5%B6%E5%AF%BE%E6%9A%B4%E9%9C%B2%E3%81%99%E3%82%8B",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": [
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@colorfulnote/112433644077406132",
-          "embedUrl": "https://mstdn.jp/@colorfulnote/112433644077406132/embed",
-          "label": "Mastodon の投稿"
-        },
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@j_armor129/112297706136014625",
-          "embedUrl": "https://mstdn.jp/@j_armor129/112297706136014625/embed",
-          "label": "Mastodon の投稿"
-        },
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@neeko/110312176215189144",
-          "embedUrl": "https://mstdn.jp/@neeko/110312176215189144/embed",
-          "label": "Mastodon の投稿"
-        }
-      ]
     },
     {
       "id": "6b38c1bd16",
