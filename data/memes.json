@@ -168,49 +168,6 @@
       "embeds": []
     },
     {
-      "id": "6b38c1bd16",
-      "name": "ポリティカルパン",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "",
-      "origin": "",
-      "usage": "",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "history": [
-        {
-          "d": "2026-12-17",
-          "h": 0.58
-        }
-      ],
-      "links": [
-        {
-          "title": "#ポリティカルパン",
-          "url": "https://mstdn.jp/tags/%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": [
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@rememberwhodidwhat/117683213050759313",
-          "embedUrl": "https://mstdn.jp/@rememberwhodidwhat/117683213050759313/embed",
-          "label": "Mastodon の投稿"
-        },
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@rememberwhodidwhat/117761471207518197",
-          "embedUrl": "https://mstdn.jp/@rememberwhodidwhat/117761471207518197/embed",
-          "label": "Mastodon の投稿"
-        },
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@rememberwhodidwhat/117674887025094820",
-          "embedUrl": "https://mstdn.jp/@rememberwhodidwhat/117674887025094820/embed",
-          "label": "Mastodon の投稿"
-        }
-      ]
-    },
-    {
       "id": "f312b52615",
       "name": "リアクション履歴の5番目がお前の本性",
       "genre": "投稿の型・チャレンジ",
