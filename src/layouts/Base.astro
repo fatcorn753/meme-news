@@ -3,6 +3,7 @@ import '../styles/tokens.css';
 import '../styles/base.css';
 import '../styles/components.css';
 import '../styles/site.css';
+import '../styles/mono.css';
 import { GENRES, byGenre, status, fmtDateTime, modeLabel } from '../lib/data.js';
 
 const { title, description = '日本のネットミームを毎日自動でまとめるサイト', current = '' } = Astro.props;
@@ -17,7 +18,7 @@ const nav = [
 ];
 ---
 <!doctype html>
-<html lang="ja" data-accent="koke">
+<html lang="ja" data-accent="mono">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
