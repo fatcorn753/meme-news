@@ -1,6 +1,125 @@
 {
-  "updatedAt": "2026-12-18T00:07:49.297Z",
+  "updatedAt": "2026-12-19T00:04:04.192Z",
   "memes": [
+    {
+      "id": "2c595e641c",
+      "name": "このタグを見た人は持ってる中で戦闘力高そうなの晒せ",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "手持ちの物や写真の中から「戦闘力が高そう」に見えるものを画像で見せ合うハッシュタグ。",
+      "origin": "2026年12月18日ごろから Misskey(misskey.io)などで使われているタグ。始めた人は不明。",
+      "usage": "強そうな物や生き物の写真に、短いひとことを添えてタグ付きで投稿する。",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-18",
+          "h": 0.9
+        },
+        {
+          "d": "2026-12-19",
+          "h": 0.74
+        }
+      ],
+      "links": [
+        {
+          "title": "#このタグを見た人は持ってる中で戦闘力高そうなの晒せ",
+          "url": "https://mstdn.jp/tags/%E3%81%93%E3%81%AE%E3%82%BF%E3%82%B0%E3%82%92%E8%A6%8B%E3%81%9F%E4%BA%BA%E3%81%AF%E6%8C%81%E3%81%A3%E3%81%A6%E3%82%8B%E4%B8%AD%E3%81%A7%E6%88%A6%E9%97%98%E5%8A%9B%E9%AB%98%E3%81%9D%E3%81%86%E3%81%AA%E3%81%AE%E6%99%92%E3%81%9B",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@Azukyuda/109472505774523883",
+          "embedUrl": "https://mstdn.jp/@Azukyuda/109472505774523883/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@pegassa06/109472467471055525",
+          "embedUrl": "https://mstdn.jp/@pegassa06/109472467471055525/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@zaoriku/109472461136262609",
+          "embedUrl": "https://mstdn.jp/@zaoriku/109472461136262609/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "b41cfbfd2d",
+      "name": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズ",
+      "genre": "ゲーム・アニメ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "h": 0.96
+        }
+      ],
+      "links": [
+        {
+          "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
+          "url": "https://anond.hatelabo.jp/20261205023035",
+          "source": "はてブ 総合"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "805d55ab73",
+      "name": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミ",
+      "genre": "その他",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "h": 0.65
+        }
+      ],
+      "links": [
+        {
+          "title": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミームを使うな！ 第3回 - コミックナタリー",
+          "url": "https://natalie.mu/comic/column/699732",
+          "source": "はてブ 面白ネタ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "f74eb4f7bb",
+      "name": "特殊性癖度チェッカー",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "history": [
+        {
+          "d": "2026-12-19",
+          "h": 0.52
+        }
+      ],
+      "links": [
+        {
+          "title": "#特殊性癖度チェッカー",
+          "url": "https://mstdn.jp/tags/%E7%89%B9%E6%AE%8A%E6%80%A7%E7%99%96%E5%BA%A6%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
     {
       "id": "a636ce3ff8",
       "name": "見た人は必ず性癖を1つ絶対暴露する",
@@ -44,49 +163,6 @@
           "type": "mastodon",
           "url": "https://mstdn.jp/@neeko/110312176215189144",
           "embedUrl": "https://mstdn.jp/@neeko/110312176215189144/embed",
-          "label": "Mastodon の投稿"
-        }
-      ]
-    },
-    {
-      "id": "2c595e641c",
-      "name": "このタグを見た人は持ってる中で戦闘力高そうなの晒せ",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "手持ちの物や写真の中から「戦闘力が高そう」に見えるものを画像で見せ合うハッシュタグ。",
-      "origin": "2026年12月18日ごろから Misskey(misskey.io)などで使われているタグ。始めた人は不明。",
-      "usage": "強そうな物や生き物の写真に、短いひとことを添えてタグ付きで投稿する。",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
-      "history": [
-        {
-          "d": "2026-12-18",
-          "h": 0.9
-        }
-      ],
-      "links": [
-        {
-          "title": "#このタグを見た人は持ってる中で戦闘力高そうなの晒せ",
-          "url": "https://mstdn.jp/tags/%E3%81%93%E3%81%AE%E3%82%BF%E3%82%B0%E3%82%92%E8%A6%8B%E3%81%9F%E4%BA%BA%E3%81%AF%E6%8C%81%E3%81%A3%E3%81%A6%E3%82%8B%E4%B8%AD%E3%81%A7%E6%88%A6%E9%97%98%E5%8A%9B%E9%AB%98%E3%81%9D%E3%81%86%E3%81%AA%E3%81%AE%E6%99%92%E3%81%9B",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": [
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@Azukyuda/109472505774523883",
-          "embedUrl": "https://mstdn.jp/@Azukyuda/109472505774523883/embed",
-          "label": "Mastodon の投稿"
-        },
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@pegassa06/109472467471055525",
-          "embedUrl": "https://mstdn.jp/@pegassa06/109472467471055525/embed",
-          "label": "Mastodon の投稿"
-        },
-        {
-          "type": "mastodon",
-          "url": "https://mstdn.jp/@zaoriku/109472461136262609",
-          "embedUrl": "https://mstdn.jp/@zaoriku/109472461136262609/embed",
           "label": "Mastodon の投稿"
         }
       ]
