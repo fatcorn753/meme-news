@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:42:03.731Z",
+  "updatedAt": "2026-12-21T00:07:09.726Z",
   "memes": [
     {
       "id": "805d55ab73",
@@ -9,7 +9,7 @@
       "origin": "",
       "usage": "",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "history": [
         {
           "d": "2026-12-19",
@@ -18,6 +18,10 @@
         {
           "d": "2026-12-20",
           "h": 0.55
+        },
+        {
+          "d": "2026-12-21",
+          "h": 0.47
         }
       ],
       "links": [
@@ -25,6 +29,181 @@
           "title": "ネットミーム「ラーメン三銃士を連れてきたよ」の元ネタに迫る | 元ネタ知らずにミームを使うな！ 第3回 - コミックナタリー",
           "url": "https://natalie.mu/comic/column/699732",
           "source": "はてブ 面白ネタ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "a20c6616d5",
+      "name": "m1グランプリ",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "history": [
+        {
+          "d": "2026-12-21",
+          "h": 0.9
+        }
+      ],
+      "links": [
+        {
+          "title": "#m1グランプリ",
+          "url": "https://mstdn.jp/tags/m1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "68d48c9e07",
+      "name": "ドライブから適当な画像を貼れ",
+      "genre": "画像・コラ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "history": [
+        {
+          "d": "2026-12-21",
+          "h": 0.87
+        }
+      ],
+      "links": [
+        {
+          "title": "#ドライブから適当な画像を貼れ",
+          "url": "https://mstdn.jp/tags/%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%81%8B%E3%82%89%E9%81%A9%E5%BD%93%E3%81%AA%E7%94%BB%E5%83%8F%E3%82%92%E8%B2%BC%E3%82%8C",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "fddcca8120",
+      "name": "なぜ日本のロボゲーは海外の一般層に受け入れられにくいのか【オリーさんのロボゲーコ",
+      "genre": "ゲーム・アニメ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "history": [
+        {
+          "d": "2026-12-21",
+          "h": 0.82
+        }
+      ],
+      "links": [
+        {
+          "title": "なぜ日本のロボゲーは海外の一般層に受け入れられにくいのか【オリーさんのロボゲーコラム】 | Game*Spark - 国内・海外ゲーム情報サイト",
+          "url": "https://www.gamespark.jp/article/2026/12/20/176348.html",
+          "source": "はてブ 総合"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "0ce3d1ef29",
+      "name": "2026年もあと少しなので引用rnで私の印象や思い出などを語ってください",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "history": [
+        {
+          "d": "2026-12-21",
+          "h": 0.79
+        }
+      ],
+      "links": [
+        {
+          "title": "#2026年もあと少しなので引用rnで私の印象や思い出などを語ってください",
+          "url": "https://mstdn.jp/tags/2026%E5%B9%B4%E3%82%82%E3%81%82%E3%81%A8%E5%B0%91%E3%81%97%E3%81%AA%E3%81%AE%E3%81%A7%E5%BC%95%E7%94%A8rn%E3%81%A7%E7%A7%81%E3%81%AE%E5%8D%B0%E8%B1%A1%E3%82%84%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AA%E3%81%A9%E3%82%92%E8%AA%9E%E3%81%A3%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "f6607b579e",
+      "name": "お気に入りの作品をドライブから再掲",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "history": [
+        {
+          "d": "2026-12-21",
+          "h": 0.78
+        }
+      ],
+      "links": [
+        {
+          "title": "#お気に入りの作品をドライブから再掲",
+          "url": "https://mstdn.jp/tags/%E3%81%8A%E6%B0%97%E3%81%AB%E5%85%A5%E3%82%8A%E3%81%AE%E4%BD%9C%E5%93%81%E3%82%92%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%81%8B%E3%82%89%E5%86%8D%E6%8E%B2",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@fuzisakitaketo/110993225987404805",
+          "embedUrl": "https://mstdn.jp/@fuzisakitaketo/110993225987404805/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "6344d1cba8",
+      "name": "村上さん生誕祭2026",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "history": [
+        {
+          "d": "2026-12-21",
+          "h": 0.6
+        }
+      ],
+      "links": [
+        {
+          "title": "#村上さん生誕祭2026",
+          "url": "https://mstdn.jp/tags/%E6%9D%91%E4%B8%8A%E3%81%95%E3%82%93%E7%94%9F%E8%AA%95%E7%A5%AD2026",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "5164fb0b78",
+      "name": "【分析】新政権打倒のうねりが街頭へ、退陣後も続くネタニヤフ氏の闘い",
+      "genre": "その他",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "history": [
+        {
+          "d": "2026-12-21",
+          "h": 0.32
+        }
+      ],
+      "links": [
+        {
+          "title": "【分析】新政権打倒のうねりが街頭へ、退陣後も続くネタニヤフ氏の闘い",
+          "url": "https://www.cnn.co.jp/world/35256667.html",
+          "source": "はてブ 総合"
         }
       ],
       "embeds": []
