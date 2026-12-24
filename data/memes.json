@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-12-23T00:58:22.865Z",
+  "updatedAt": "2026-12-24T01:05:18.079Z",
   "memes": [
+    {
+      "id": "8f4d0e637d",
+      "name": "くまぷgame",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "「くまぷ」の名前が付いたウェブゲーム(布団はがし・オセロなど)の結果を共有するハッシュタグ。",
+      "origin": "2026年12月中旬から Misskey(misskey.io)などで共有されているウェブゲームのタグ。作者は不明。",
+      "usage": "ゲームのスコアやランク、勝敗をタグ付きで投稿する。",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-24",
+      "history": [
+        {
+          "d": "2026-12-11",
+          "h": 0.65
+        },
+        {
+          "d": "2026-12-24",
+          "h": 0.73
+        }
+      ],
+      "links": [
+        {
+          "title": "#くまぷgame",
+          "url": "https://mstdn.jp/tags/%E3%81%8F%E3%81%BE%E3%81%B7game",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "3b1b961291",
+      "name": "せと打ってクリスマスにもらえるもの",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "history": [
+        {
+          "d": "2026-12-24",
+          "h": 0.93
+        }
+      ],
+      "links": [
+        {
+          "title": "#せと打ってクリスマスにもらえるもの",
+          "url": "https://mstdn.jp/tags/%E3%81%9B%E3%81%A8%E6%89%93%E3%81%A3%E3%81%A6%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AB%E3%82%82%E3%82%89%E3%81%88%E3%82%8B%E3%82%82%E3%81%AE",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@REBI/115485708216788222",
+          "embedUrl": "https://mstdn.jp/@REBI/115485708216788222/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@REBI/115655788927826643",
+          "embedUrl": "https://mstdn.jp/@REBI/115655788927826643/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@Takahsh_Yoshfsa/115655725342173419",
+          "embedUrl": "https://mstdn.jp/@Takahsh_Yoshfsa/115655725342173419/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "4da6de76e1",
+      "name": "クリスマスを祝おう",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "history": [
+        {
+          "d": "2026-12-24",
+          "h": 0.75
+        }
+      ],
+      "links": [
+        {
+          "title": "#クリスマスを祝おう",
+          "url": "https://mstdn.jp/tags/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%92%E7%A5%9D%E3%81%8A%E3%81%86",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "84233e4e84",
+      "name": "くまぷダンゴムシの冒険",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "history": [
+        {
+          "d": "2026-12-24",
+          "h": 0.7
+        }
+      ],
+      "links": [
+        {
+          "title": "#くまぷダンゴムシの冒険",
+          "url": "https://mstdn.jp/tags/%E3%81%8F%E3%81%BE%E3%81%B7%E3%83%80%E3%83%B3%E3%82%B4%E3%83%A0%E3%82%B7%E3%81%AE%E5%86%92%E9%99%BA",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "fdab5032cb",
+      "name": "カスタム絵文字タイトルガチャ",
+      "genre": "ゲーム・アニメ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "history": [
+        {
+          "d": "2026-12-24",
+          "h": 0.58
+        }
+      ],
+      "links": [
+        {
+          "title": "#カスタム絵文字タイトルガチャ",
+          "url": "https://mstdn.jp/tags/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E7%B5%B5%E6%96%87%E5%AD%97%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E3%82%AC%E3%83%81%E3%83%A3",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "faa0e4913b",
+      "name": "比例定数削減反対",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "history": [
+        {
+          "d": "2026-12-24",
+          "h": 0.55
+        }
+      ],
+      "links": [
+        {
+          "title": "#比例定数削減反対",
+          "url": "https://mstdn.jp/tags/%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@hananagi3/117834559947154467",
+          "embedUrl": "https://mstdn.jp/@hananagi3/117834559947154467/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@chosi_t/117829361399708414",
+          "embedUrl": "https://mstdn.jp/@chosi_t/117829361399708414/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@hananagi3/117834574053358911",
+          "embedUrl": "https://mstdn.jp/@hananagi3/117834574053358911/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
     {
       "id": "6b047048b3",
       "name": "2026年もあと少しなのでかまってくれた人みんなにありがとう",
@@ -1629,30 +1815,6 @@
         {
           "title": "#くまぷオセロ",
           "url": "https://mstdn.jp/tags/%E3%81%8F%E3%81%BE%E3%81%B7%E3%82%AA%E3%82%BB%E3%83%AD",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": []
-    },
-    {
-      "id": "8f4d0e637d",
-      "name": "くまぷgame",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "「くまぷ」の名前が付いたウェブゲーム(布団はがし・オセロなど)の結果を共有するハッシュタグ。",
-      "origin": "2026年12月中旬から Misskey(misskey.io)などで共有されているウェブゲームのタグ。作者は不明。",
-      "usage": "ゲームのスコアやランク、勝敗をタグ付きで投稿する。",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "history": [
-        {
-          "d": "2026-12-11",
-          "h": 0.65
-        }
-      ],
-      "links": [
-        {
-          "title": "#くまぷgame",
-          "url": "https://mstdn.jp/tags/%E3%81%8F%E3%81%BE%E3%81%B7game",
           "source": "Mastodon タグ"
         }
       ],
