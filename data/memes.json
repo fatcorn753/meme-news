@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-24T01:05:18.079Z",
+  "updatedAt": "2026-12-25T01:02:27.010Z",
   "memes": [
-    {
-      "id": "8f4d0e637d",
-      "name": "くまぷgame",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "「くまぷ」の名前が付いたウェブゲーム(布団はがし・オセロなど)の結果を共有するハッシュタグ。",
-      "origin": "2026年12月中旬から Misskey(misskey.io)などで共有されているウェブゲームのタグ。作者は不明。",
-      "usage": "ゲームのスコアやランク、勝敗をタグ付きで投稿する。",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-24",
-      "history": [
-        {
-          "d": "2026-12-11",
-          "h": 0.65
-        },
-        {
-          "d": "2026-12-24",
-          "h": 0.73
-        }
-      ],
-      "links": [
-        {
-          "title": "#くまぷgame",
-          "url": "https://mstdn.jp/tags/%E3%81%8F%E3%81%BE%E3%81%B7game",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": []
-    },
     {
       "id": "3b1b961291",
       "name": "せと打ってクリスマスにもらえるもの",
@@ -37,11 +9,15 @@
       "origin": "",
       "usage": "",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "history": [
         {
           "d": "2026-12-24",
           "h": 0.93
+        },
+        {
+          "d": "2026-12-25",
+          "h": 0.64
         }
       ],
       "links": [
@@ -71,6 +47,293 @@
           "label": "Mastodon の投稿"
         }
       ]
+    },
+    {
+      "id": "40568e822d",
+      "name": "2026年もあと少しなので好きなパンを教えてください",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.9
+        }
+      ],
+      "links": [
+        {
+          "title": "#2026年もあと少しなので好きなパンを教えてください",
+          "url": "https://mstdn.jp/tags/2026%E5%B9%B4%E3%82%82%E3%81%82%E3%81%A8%E5%B0%91%E3%81%97%E3%81%AA%E3%81%AE%E3%81%A7%E5%A5%BD%E3%81%8D%E3%81%AA%E3%83%91%E3%83%B3%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "9cba1d9718",
+      "name": "2026年もあと少しなのでリアクションで私の印象を表してみてください",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.85
+        }
+      ],
+      "links": [
+        {
+          "title": "#2026年もあと少しなのでリアクションで私の印象を表してみてください",
+          "url": "https://mstdn.jp/tags/2026%E5%B9%B4%E3%82%82%E3%81%82%E3%81%A8%E5%B0%91%E3%81%97%E3%81%AA%E3%81%AE%E3%81%A7%E3%83%AA%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%A7%E7%A7%81%E3%81%AE%E5%8D%B0%E8%B1%A1%E3%82%92%E8%A1%A8%E3%81%97%E3%81%A6%E3%81%BF%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "b187f1a1ba",
+      "name": "クリスマスイヴなのでなにかネタを提供しようとしましたが思いつかなかったので寿司ネ",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.78
+        }
+      ],
+      "links": [
+        {
+          "title": "#クリスマスイヴなのでなにかネタを提供しようとしましたが思いつかなかったので寿司ネタでいかせて頂きます申し訳ございませんでしたではあなたの好きな寿司ネタをお書きください",
+          "url": "https://mstdn.jp/tags/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%B4%E3%81%AA%E3%81%AE%E3%81%A7%E3%81%AA%E3%81%AB%E3%81%8B%E3%83%8D%E3%82%BF%E3%82%92%E6%8F%90%E4%BE%9B%E3%81%97%E3%82%88%E3%81%86%E3%81%A8%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C%E6%80%9D%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E5%AF%BF%E5%8F%B8%E3%83%8D%E3%82%BF%E3%81%A7%E3%81%84%E3%81%8B%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%99%E7%94%B3%E3%81%97%E8%A8%B3%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93%E3%81%A7%E3%81%97%E3%81%9F%E3%81%A7%E3%81%AF%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%A5%BD%E3%81%8D%E3%81%AA%E5%AF%BF%E5%8F%B8%E3%83%8D%E3%82%BF%E3%82%92%E3%81%8A%E6%9B%B8%E3%81%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "d38fce069f",
+      "name": "昔の作品だから仕方ないけど、ここの合成めっちゃシュールで笑ってしまう「いくらなん",
+      "genre": "画像・コラ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.68
+        }
+      ],
+      "links": [
+        {
+          "title": "昔の作品だから仕方ないけど、ここの合成めっちゃシュールで笑ってしまう「いくらなんでも雑コラすぎて笑う」「もうちょい何とかならんかったのか…」",
+          "url": "https://togetter.com/li/2788597",
+          "source": "はてブ エンタメ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "a646289ad7",
+      "name": "クリスマス",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.67
+        }
+      ],
+      "links": [
+        {
+          "title": "#クリスマス",
+          "url": "https://mstdn.jp/tags/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@tam_ps23/117696835267103868",
+          "embedUrl": "https://mstdn.jp/@tam_ps23/117696835267103868/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@st80/115775527938955013",
+          "embedUrl": "https://mstdn.jp/@st80/115775527938955013/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@tam_ps23/117841442016692296",
+          "embedUrl": "https://mstdn.jp/@tam_ps23/117841442016692296/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "9d930dfe90",
+      "name": "アイマス年末感謝祭2026",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.65
+        }
+      ],
+      "links": [
+        {
+          "title": "#アイマス年末感謝祭2026",
+          "url": "https://mstdn.jp/tags/%E3%82%A2%E3%82%A4%E3%83%9E%E3%82%B9%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD2026",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "3f3d4b6097",
+      "name": "マラカスサンタからのクリスマスプレゼント",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.62
+        }
+      ],
+      "links": [
+        {
+          "title": "#マラカスサンタからのクリスマスプレゼント",
+          "url": "https://mstdn.jp/tags/%E3%83%9E%E3%83%A9%E3%82%AB%E3%82%B9%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%8B%E3%82%89%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "257c5e1cf7",
+      "name": "実況",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.54
+        }
+      ],
+      "links": [
+        {
+          "title": "#実況",
+          "url": "https://mstdn.jp/tags/%E5%AE%9F%E6%B3%81",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "570560d555",
+      "name": "クリスマスにはシャケを食え",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "history": [
+        {
+          "d": "2026-12-25",
+          "h": 0.5
+        }
+      ],
+      "links": [
+        {
+          "title": "#クリスマスにはシャケを食え",
+          "url": "https://mstdn.jp/tags/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AB%E3%81%AF%E3%82%B7%E3%83%A3%E3%82%B1%E3%82%92%E9%A3%9F%E3%81%88",
+          "source": "Mastodon タグ"
+        },
+        {
+          "title": "クリスマスにはシャケを食え",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AB%E3%81%AF%E3%82%B7%E3%83%A3%E3%82%B1%E3%82%92%E9%A3%9F%E3%81%88",
+          "source": "Wikipedia"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@aimiteno_c/113712175955578882",
+          "embedUrl": "https://mstdn.jp/@aimiteno_c/113712175955578882/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@twistedgender/113713315063630111",
+          "embedUrl": "https://mstdn.jp/@twistedgender/113713315063630111/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@honeybutter/115774172290877067",
+          "embedUrl": "https://mstdn.jp/@honeybutter/115774172290877067/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "8f4d0e637d",
+      "name": "くまぷgame",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "「くまぷ」の名前が付いたウェブゲーム(布団はがし・オセロなど)の結果を共有するハッシュタグ。",
+      "origin": "2026年12月中旬から Misskey(misskey.io)などで共有されているウェブゲームのタグ。作者は不明。",
+      "usage": "ゲームのスコアやランク、勝敗をタグ付きで投稿する。",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-24",
+      "history": [
+        {
+          "d": "2026-12-11",
+          "h": 0.65
+        },
+        {
+          "d": "2026-12-24",
+          "h": 0.73
+        }
+      ],
+      "links": [
+        {
+          "title": "#くまぷgame",
+          "url": "https://mstdn.jp/tags/%E3%81%8F%E3%81%BE%E3%81%B7game",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
     },
     {
       "id": "4da6de76e1",
