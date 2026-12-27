@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:50:45.541Z",
+  "updatedAt": "2026-12-27T00:19:30.106Z",
   "mode": "rules",
   "sources": [
     {
@@ -42,6 +42,6 @@
   "errors": [
     "github-models: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
   ],
-  "added": 1,
-  "total": 76
+  "added": 6,
+  "total": 82
 }
