@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:45:21.337Z",
+  "updatedAt": "2026-12-31T01:29:19.382Z",
   "memes": [
     {
       "id": "784e65aaa7",
@@ -9,7 +9,7 @@
       "origin": "",
       "usage": "",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "history": [
         {
           "d": "2026-12-29",
@@ -18,6 +18,10 @@
         {
           "d": "2026-12-30",
           "h": 0.84
+        },
+        {
+          "d": "2026-12-31",
+          "h": 0.79
         }
       ],
       "links": [
@@ -28,6 +32,233 @@
         }
       ],
       "embeds": []
+    },
+    {
+      "id": "0548aa3c41",
+      "name": "冬の小樽港名物「融雪場で働く重機たち」これって何をしてるんですか？野生のユンボが",
+      "genre": "その他",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-31",
+      "history": [
+        {
+          "d": "2026-12-29",
+          "h": 0.92
+        },
+        {
+          "d": "2026-12-30",
+          "h": 0.81
+        },
+        {
+          "d": "2026-12-31",
+          "h": 0.76
+        }
+      ],
+      "links": [
+        {
+          "title": "冬の小樽港名物「融雪場で働く重機たち」これって何をしてるんですか？野生のユンボが水を飲んでるだけ？→勉強になる解説と大喜利が入り混じる",
+          "url": "https://togetter.com/li/2790953",
+          "source": "はてブ 面白ネタ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "f0366e1cfa",
+      "name": "今年何のびた",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "この1年でリアクションを多く集めた自分の投稿を振り返るハッシュタグ。",
+      "origin": "2026年12月中旬から Misskey(misskey.io)で使われているタグ。集計投稿には Misskey の Play へのリンクが付いているが、作者は不明。",
+      "usage": "「過去1年間のリアクション獲得トップ3」のような集計結果や、今年伸びた作品を貼って投稿する。",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-31",
+      "history": [
+        {
+          "d": "2026-12-10",
+          "h": 0.86
+        },
+        {
+          "d": "2026-12-11",
+          "h": 0.59
+        },
+        {
+          "d": "2026-12-31",
+          "h": 0.51
+        }
+      ],
+      "links": [
+        {
+          "title": "#今年何のびた",
+          "url": "https://mstdn.jp/tags/%E4%BB%8A%E5%B9%B4%E4%BD%95%E3%81%AE%E3%81%B3%E3%81%9F",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "4d1a803a69",
+      "name": "2026も終わるので思ってたこと正直に言う",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "history": [
+        {
+          "d": "2026-12-31",
+          "h": 0.9
+        }
+      ],
+      "links": [
+        {
+          "title": "#2026も終わるので思ってたこと正直に言う",
+          "url": "https://mstdn.jp/tags/2026%E3%82%82%E7%B5%82%E3%82%8F%E3%82%8B%E3%81%AE%E3%81%A7%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%9F%E3%81%93%E3%81%A8%E6%AD%A3%E7%9B%B4%E3%81%AB%E8%A8%80%E3%81%86",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "1579bbb9bb",
+      "name": "かと打って彼氏や彼女がでてこなかったらお前一生非リア",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "history": [
+        {
+          "d": "2026-12-31",
+          "h": 0.82
+        }
+      ],
+      "links": [
+        {
+          "title": "#かと打って彼氏や彼女がでてこなかったらお前一生非リア",
+          "url": "https://mstdn.jp/tags/%E3%81%8B%E3%81%A8%E6%89%93%E3%81%A3%E3%81%A6%E5%BD%BC%E6%B0%8F%E3%82%84%E5%BD%BC%E5%A5%B3%E3%81%8C%E3%81%A7%E3%81%A6%E3%81%93%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%89%E3%81%8A%E5%89%8D%E4%B8%80%E7%94%9F%E9%9D%9E%E3%83%AA%E3%82%A2",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "50a2d2539f",
+      "name": "今年最後のフォロー祭り",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "history": [
+        {
+          "d": "2026-12-31",
+          "h": 0.72
+        }
+      ],
+      "links": [
+        {
+          "title": "#今年最後のフォロー祭り",
+          "url": "https://mstdn.jp/tags/%E4%BB%8A%E5%B9%B4%E6%9C%80%E5%BE%8C%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC%E7%A5%AD%E3%82%8A",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "2968dd7f2c",
+      "name": "今月描いたイラストを晒そう",
+      "genre": "画像・コラ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "history": [
+        {
+          "d": "2026-12-31",
+          "h": 0.65
+        }
+      ],
+      "links": [
+        {
+          "title": "#今月描いたイラストを晒そう",
+          "url": "https://mstdn.jp/tags/%E4%BB%8A%E6%9C%88%E6%8F%8F%E3%81%84%E3%81%9F%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E3%82%92%E6%99%92%E3%81%9D%E3%81%86",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "e147de3eb8",
+      "name": "2026年に買ってよかったもの",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "history": [
+        {
+          "d": "2026-12-31",
+          "h": 0.6
+        }
+      ],
+      "links": [
+        {
+          "title": "#2026年に買ってよかったもの",
+          "url": "https://mstdn.jp/tags/2026%E5%B9%B4%E3%81%AB%E8%B2%B7%E3%81%A3%E3%81%A6%E3%82%88%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%82%E3%81%AE",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "17ada99ce9",
+      "name": "今月描いた絵を晒そう",
+      "genre": "画像・コラ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "history": [
+        {
+          "d": "2026-12-31",
+          "h": 0.56
+        }
+      ],
+      "links": [
+        {
+          "title": "#今月描いた絵を晒そう",
+          "url": "https://mstdn.jp/tags/%E4%BB%8A%E6%9C%88%E6%8F%8F%E3%81%84%E3%81%9F%E7%B5%B5%E3%82%92%E6%99%92%E3%81%9D%E3%81%86",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@Juankprada/116671877294525841",
+          "embedUrl": "https://mstdn.jp/@Juankprada/116671877294525841/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@ststmks/112518324529590511",
+          "embedUrl": "https://mstdn.jp/@ststmks/112518324529590511/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@taruinesou/110979221516916527",
+          "embedUrl": "https://mstdn.jp/@taruinesou/110979221516916527/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
     },
     {
       "id": "b1f68da57c",
@@ -63,34 +294,6 @@
           "label": "Mastodon の投稿"
         }
       ]
-    },
-    {
-      "id": "0548aa3c41",
-      "name": "冬の小樽港名物「融雪場で働く重機たち」これって何をしてるんですか？野生のユンボが",
-      "genre": "その他",
-      "summary": "",
-      "origin": "",
-      "usage": "",
-      "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-30",
-      "history": [
-        {
-          "d": "2026-12-29",
-          "h": 0.92
-        },
-        {
-          "d": "2026-12-30",
-          "h": 0.81
-        }
-      ],
-      "links": [
-        {
-          "title": "冬の小樽港名物「融雪場で働く重機たち」これって何をしてるんですか？野生のユンボが水を飲んでるだけ？→勉強になる解説と大喜利が入り混じる",
-          "url": "https://togetter.com/li/2790953",
-          "source": "はてブ 面白ネタ"
-        }
-      ],
-      "embeds": []
     },
     {
       "id": "bce495b3ee",
@@ -2489,34 +2692,6 @@
           "label": "Mastodon の投稿"
         }
       ]
-    },
-    {
-      "id": "f0366e1cfa",
-      "name": "今年何のびた",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "この1年でリアクションを多く集めた自分の投稿を振り返るハッシュタグ。",
-      "origin": "2026年12月中旬から Misskey(misskey.io)で使われているタグ。集計投稿には Misskey の Play へのリンクが付いているが、作者は不明。",
-      "usage": "「過去1年間のリアクション獲得トップ3」のような集計結果や、今年伸びた作品を貼って投稿する。",
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-11",
-      "history": [
-        {
-          "d": "2026-12-10",
-          "h": 0.86
-        },
-        {
-          "d": "2026-12-11",
-          "h": 0.59
-        }
-      ],
-      "links": [
-        {
-          "title": "#今年何のびた",
-          "url": "https://mstdn.jp/tags/%E4%BB%8A%E5%B9%B4%E4%BD%95%E3%81%AE%E3%81%B3%E3%81%9F",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": []
     },
     {
       "id": "99add6b002",
