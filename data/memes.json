@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:47:17.909Z",
+  "updatedAt": "2027-01-02T01:48:33.606Z",
   "memes": [
     {
       "id": "784e65aaa7",
@@ -9,7 +9,7 @@
       "origin": "",
       "usage": "",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": [
         {
           "d": "2026-12-29",
@@ -26,6 +26,10 @@
         {
           "d": "2027-01-01",
           "h": 0.71
+        },
+        {
+          "d": "2027-01-02",
+          "h": 0.65
         }
       ],
       "links": [
@@ -45,7 +49,7 @@
       "origin": "",
       "usage": "",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "history": [
         {
           "d": "2026-12-29",
@@ -62,6 +66,10 @@
         {
           "d": "2027-01-01",
           "h": 0.68
+        },
+        {
+          "d": "2027-01-02",
+          "h": 0.63
         }
       ],
       "links": [
@@ -69,6 +77,205 @@
           "title": "冬の小樽港名物「融雪場で働く重機たち」これって何をしてるんですか？野生のユンボが水を飲んでるだけ？→勉強になる解説と大喜利が入り混じる",
           "url": "https://togetter.com/li/2790953",
           "source": "はてブ 面白ネタ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "fa1ef11266",
+      "name": "わたしのio2026",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "history": [
+        {
+          "d": "2027-01-01",
+          "h": 0.99
+        },
+        {
+          "d": "2027-01-02",
+          "h": 0.89
+        }
+      ],
+      "links": [
+        {
+          "title": "#わたしのio2026",
+          "url": "https://mstdn.jp/tags/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AEio2026",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "9dedbc5983",
+      "name": "年末お焚き上げノート2026",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "history": [
+        {
+          "d": "2027-01-01",
+          "h": 0.9
+        },
+        {
+          "d": "2027-01-02",
+          "h": 0.53
+        }
+      ],
+      "links": [
+        {
+          "title": "#年末お焚き上げノート2026",
+          "url": "https://mstdn.jp/tags/%E5%B9%B4%E6%9C%AB%E3%81%8A%E7%84%9A%E3%81%8D%E4%B8%8A%E3%81%92%E3%83%8E%E3%83%BC%E3%83%882026",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "c493e33d4d",
+      "name": "おせちあそび",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "history": [
+        {
+          "d": "2027-01-01",
+          "h": 0.87
+        },
+        {
+          "d": "2027-01-02",
+          "h": 0.69
+        }
+      ],
+      "links": [
+        {
+          "title": "#おせちあそび",
+          "url": "https://mstdn.jp/tags/%E3%81%8A%E3%81%9B%E3%81%A1%E3%81%82%E3%81%9D%E3%81%B3",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "7920ff5f17",
+      "name": "ミス廃格付けチェック",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "history": [
+        {
+          "d": "2027-01-02",
+          "h": 0.85
+        }
+      ],
+      "links": [
+        {
+          "title": "#ミス廃格付けチェック",
+          "url": "https://mstdn.jp/tags/%E3%83%9F%E3%82%B9%E5%BB%83%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "2ce97b1534",
+      "name": "クソデカおみくじ",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "history": [
+        {
+          "d": "2027-01-02",
+          "h": 0.74
+        }
+      ],
+      "links": [
+        {
+          "title": "#クソデカおみくじ",
+          "url": "https://mstdn.jp/tags/%E3%82%AF%E3%82%BD%E3%83%87%E3%82%AB%E3%81%8A%E3%81%BF%E3%81%8F%E3%81%98",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": []
+    },
+    {
+      "id": "b2d5b085f5",
+      "name": "月初めだし先月のお気に入り",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "history": [
+        {
+          "d": "2027-01-02",
+          "h": 0.61
+        }
+      ],
+      "links": [
+        {
+          "title": "#月初めだし先月のお気に入り",
+          "url": "https://mstdn.jp/tags/%E6%9C%88%E5%88%9D%E3%82%81%E3%81%A0%E3%81%97%E5%85%88%E6%9C%88%E3%81%AE%E3%81%8A%E6%B0%97%E3%81%AB%E5%85%A5%E3%82%8A",
+          "source": "Mastodon タグ"
+        }
+      ],
+      "embeds": [
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@Mistery_Aqua/112539943678264854",
+          "embedUrl": "https://mstdn.jp/@Mistery_Aqua/112539943678264854/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@Mistery_Aqua/112015674224905653",
+          "embedUrl": "https://mstdn.jp/@Mistery_Aqua/112015674224905653/embed",
+          "label": "Mastodon の投稿"
+        },
+        {
+          "type": "mastodon",
+          "url": "https://mstdn.jp/@Mistery_Aqua/111157924326217994",
+          "embedUrl": "https://mstdn.jp/@Mistery_Aqua/111157924326217994/embed",
+          "label": "Mastodon の投稿"
+        }
+      ]
+    },
+    {
+      "id": "6ec2232e19",
+      "name": "格付けチェック",
+      "genre": "投稿の型・チャレンジ",
+      "summary": "",
+      "origin": "",
+      "usage": "",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "history": [
+        {
+          "d": "2027-01-02",
+          "h": 0.5
+        }
+      ],
+      "links": [
+        {
+          "title": "#格付けチェック",
+          "url": "https://mstdn.jp/tags/%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF",
+          "source": "Mastodon タグ"
         }
       ],
       "embeds": []
@@ -128,78 +335,6 @@
         {
           "title": "#2026年もあと少しなのでかまってくれた人みんなにありがとう",
           "url": "https://mstdn.jp/tags/2026%E5%B9%B4%E3%82%82%E3%81%82%E3%81%A8%E5%B0%91%E3%81%97%E3%81%AA%E3%81%AE%E3%81%A7%E3%81%8B%E3%81%BE%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": []
-    },
-    {
-      "id": "fa1ef11266",
-      "name": "わたしのio2026",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "",
-      "origin": "",
-      "usage": "",
-      "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
-      "history": [
-        {
-          "d": "2027-01-01",
-          "h": 0.99
-        }
-      ],
-      "links": [
-        {
-          "title": "#わたしのio2026",
-          "url": "https://mstdn.jp/tags/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AEio2026",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": []
-    },
-    {
-      "id": "9dedbc5983",
-      "name": "年末お焚き上げノート2026",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "",
-      "origin": "",
-      "usage": "",
-      "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
-      "history": [
-        {
-          "d": "2027-01-01",
-          "h": 0.9
-        }
-      ],
-      "links": [
-        {
-          "title": "#年末お焚き上げノート2026",
-          "url": "https://mstdn.jp/tags/%E5%B9%B4%E6%9C%AB%E3%81%8A%E7%84%9A%E3%81%8D%E4%B8%8A%E3%81%92%E3%83%8E%E3%83%BC%E3%83%882026",
-          "source": "Mastodon タグ"
-        }
-      ],
-      "embeds": []
-    },
-    {
-      "id": "c493e33d4d",
-      "name": "おせちあそび",
-      "genre": "投稿の型・チャレンジ",
-      "summary": "",
-      "origin": "",
-      "usage": "",
-      "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
-      "history": [
-        {
-          "d": "2027-01-01",
-          "h": 0.87
-        }
-      ],
-      "links": [
-        {
-          "title": "#おせちあそび",
-          "url": "https://mstdn.jp/tags/%E3%81%8A%E3%81%9B%E3%81%A1%E3%81%82%E3%81%9D%E3%81%B3",
           "source": "Mastodon タグ"
         }
       ],
